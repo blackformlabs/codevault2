@@ -1,0 +1,5 @@
+{
+  "name": "CodeVault",
+  "description": "Secure vault for source code archives with Telegram integration and real-time upload tracking.",
+  "requestFramePermissions": []
+}

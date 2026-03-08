@@ -1,11 +1,50 @@
-<div align="center">
+# 🔐 CodeVault
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A premium, high-density source code archive manager with seamless Telegram integration.
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Features
+- **Telegram Bot Integration:** Upload `.zip` archives directly via Telegram.
+- **Real-time Tracking:** Visual progress bars for uploads in the bot.
+- **Advanced Organization:** Categorize projects, add tags, and search instantly.
+- **Secure Storage:** Private server-side vault for your source code.
+- **Monochrome UI:** Clean, professional dashboard built with React and Framer Motion.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🛠️ Tech Stack
+- **Frontend:** React 19, Tailwind CSS, Framer Motion, Lucide Icons.
+- **Backend:** Node.js, Express.
+- **Database:** SQLite (Better-SQLite3).
+- **Bot API:** Node-Telegram-Bot-Api.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## ⚙️ Setup & Installation
 
-</div>
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/codevault.git
+   cd codevault
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables:**
+   Create a `.env` file in the root directory:
+   ```env
+   TELEGRAM_BOT_TOKEN=your_bot_token_here
+   APP_URL=your_deployed_url_here
+   ```
+
+4. **Run in Development:**
+   ```bash
+   npm run dev
+   ```
+
+5. **Build for Production:**
+   ```bash
+   npm run build
+   npm start
+   ```
+
+## 🛡️ License
+MIT License - Feel free to use and modify for your own projects.
